@@ -7,11 +7,11 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="theme-color" content="#2FA36B">
-<title>Grocery list · Nabbo</title>
+<title>Grocery list · Beelist</title>
 <!--
-  A Nabbo errand list. The list is in the link itself, after the #, which browsers never send to any server:
+  A Beelist errand list. The list is in the link itself, after the #, which browsers never send to any server:
   this page only reads it on your phone. Check marks are kept in this browser. "Send back" gives the sender a
-  link that checks those things off in their Nabbo.
+  link that checks those things off in their Beelist.
 -->
 <style>
   :root { --leaf: #2FA36B; --leaf-deep: #1E7A4E; --paper: #F6FBF7; --ink: #15201A; --muted: #66736B; --line: #DCE7DF; }
@@ -53,7 +53,7 @@
   </header>
   <p class="sub" id="sub"></p>
   <div id="list"></div>
-  <footer>Made with Nabbo. This list is only in the link; nothing is sent anywhere.</footer>
+  <footer>Made with Beelist. This list is only in the link; nothing is sent anywhere.</footer>
 </main>
 <div class="bar"><div><button class="send" id="send" disabled>Send back</button></div></div>
 <script>
@@ -121,8 +121,8 @@
     var ids = Object.keys(done);
     var names = [];
     data.g.forEach(function (g) { g[1].forEach(function (p) { if (done[p[1]]) names.push(p[0]); }); });
-    var url = location.origin + "/nabbo/got.html#" + ids.join(",");
-    var text = "Got: " + names.join(", ") + ". Tap to check them off in Nabbo:";
+    var url = location.origin + "/beelist/got.html#" + ids.join(",");
+    var text = "Got: " + names.join(", ") + ". Tap to check them off in Beelist:";
     if (navigator.share) {
       navigator.share({ text: text, url: url }).catch(function () {});
     } else {
