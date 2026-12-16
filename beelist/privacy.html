@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
-<meta name="theme-color" content="#2FA36B">
+<meta name="theme-color" content="#FFCE50">
 <title>Privacy · Beelist</title>
 <style>
-  :root { --leaf: #2FA36B; --paper: #F6FBF7; --ink: #15201A; --muted: #66736B; --line: #DCE7DF; }
+  :root { --honey: #FFCE50; --forest: #29432B; --link: #29432B; --paper: #FFFCF3; --ink: #1C221D; --muted: #6B6A60; --line: #ECE4CF; }
   @media (prefers-color-scheme: dark) {
-    :root { --paper: #0F1411; --ink: #EEF5F0; --muted: #93A39A; --line: #26302A; --leaf: #39B77D; }
+    :root { --paper: #121412; --ink: #F2F1EA; --muted: #A3A196; --line: #2A2E2A; --link: #FFCE50; }
   }
   body { margin: 0; background: var(--paper); color: var(--ink);
          font: 17px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
@@ -20,34 +20,40 @@
   h2 { font-size: 19px; margin: 30px 0 6px; }
   p, li { margin: 0 0 10px; }
   ul { padding-left: 22px; }
-  a { color: var(--leaf); }
+  a { color: var(--link); text-decoration-thickness: 1.5px; text-underline-offset: 2px; }
   footer { color: var(--muted); font-size: 13px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 14px; }
 </style>
 </head>
 <body>
 <main>
   <h1>Privacy</h1>
-  <p class="sub">Updated December 12, 2026</p>
+  <p class="sub">Updated December 16, 2026</p>
 
   <p>Beelist is a grocery list. It has no account, no ads, no analytics and no tracking, and yeep boop runs no servers for it. We never see your list, where you shop or anything else you do in the app.</p>
 
   <h2>Where your list is kept</h2>
-  <p>On your iPhone and Apple Watch. If you share a list with family, it's kept in your own iCloud through Apple's CloudKit, where only you and the people you invite can see it. If you turn on Reminders sync, it's also in Apple Reminders. Apple's privacy policy covers iCloud and Reminders.</p>
+  <p>On your iPhone and Apple Watch. If you share a list with family, it's kept in your own iCloud through Apple's CloudKit, where only you and the people you invite can see it. If you turn on Reminders sync, it's also in Apple Reminders. Past trips and saved recipes stay on your iPhone. Apple's privacy policy covers iCloud and Reminders.</p>
+
+  <h2>Family</h2>
+  <p>On a shared family list, the people you invite see the items and who checked them off. If you turn on "Tell family when I'm shopping" (it's off until you turn it on), they also see the name of the store you're at while you shop. Turn it off any time in Settings.</p>
 
   <h2>Location</h2>
   <p>With your permission, Beelist uses your location on your iPhone to notice when you arrive at a grocery store or Costco, so it can show your list and keep a record of the trip. The store's name and town are saved with the trip on your iPhone. Your location is never sent to us or to anyone else. Beelist looks up nearby stores with Apple Maps, which Apple's privacy policy covers.</p>
 
   <h2>Microphone and speech</h2>
-  <p>When you tap the mic, what you say is turned into text on your iPhone. Recordings aren't kept and nothing you say leaves the device.</p>
+  <p>When you tap the mic on your iPhone, what you say is turned into text on your iPhone. On Apple Watch, a few seconds of audio are sent straight to your own iPhone, which turns them into text the same way and sends the words back. Recordings are deleted right after, on both, and never go anywhere else.</p>
 
   <h2>Camera and photos</h2>
   <p>Photos of lists, recipes, carts and receipts are read on your iPhone. The photo isn't kept, only the items or total it found.</p>
 
   <h2>Apple Intelligence</h2>
-  <p>On iPhones that have it, Beelist uses Apple Intelligence on the device to turn what you said or photographed into list items. It runs on your iPhone and Beelist sends nothing to any outside AI service. You always see the suggested items and choose which to add.</p>
+  <p>On devices that have it, Beelist uses Apple Intelligence to turn what you said or photographed into list items, to sort new items into aisles, and (with Beelist Pro) to answer what you ask in the add bar. It runs on your iPhone, or on Apple's Private Cloud Compute when a request needs Apple's larger model. Private Cloud Compute is run by Apple, keeps nothing after answering, and we can't see what's sent. Beelist sends nothing to any other AI service. Every change it makes to your list shows with Undo.</p>
 
   <h2>Purchases</h2>
   <p>Beelist Pro is bought through the App Store. Apple handles payment; we never see your payment details.</p>
+
+  <h2>Notifications and feedback</h2>
+  <p>Notifications (like your list when you arrive at a store) are made on your iPhone; Beelist runs no push server. If you send feedback, it opens your own mail app, and you see everything in the email before you send it.</p>
 
   <h2>Children</h2>
   <p>Beelist collects no personal information from anyone, including children.</p>
